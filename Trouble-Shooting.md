@@ -4,6 +4,10 @@ Welcome to the todoListApp **Trouble shooting** wiki!
 
 ### Encounter yellow box with message below
 `Animated: useNativeDriver was not specified. This is a required option and must be explicitly set to true or false`
+
+#### encountered when
+using Toast from native-base
+
 #### solution
 Add `useNativeDriver: true`
 
