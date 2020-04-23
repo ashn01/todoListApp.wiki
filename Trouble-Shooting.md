@@ -21,7 +21,7 @@ references: [https://www.youtube.com/watch?v=xGQJg31TPtU](https://www.youtube.co
 ### Updating android widget
 references: [https://code.tutsplus.com/tutorials/code-a-widget-for-your-android-app-updating-your-widget--cms-30528](https://code.tutsplus.com/tutorials/code-a-widget-for-your-android-app-updating-your-widget--cms-30528)
 
-### usage of SQLite
+### Usage of SQLite
 #### solution
 used react-native-sqlite-storage, and followed its instruction
 references: [https://github.com/andpor/react-native-sqlite-storage](https://github.com/andpor/react-native-sqlite-storage)
