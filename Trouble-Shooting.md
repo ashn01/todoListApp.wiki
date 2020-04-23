@@ -16,6 +16,7 @@ references: [https://reactnative.dev/blog/2017/02/14/using-native-driver-for-ani
 [https://github.com/GeekyAnts/NativeBase/issues/3109](https://github.com/GeekyAnts/NativeBase/issues/3109)
 
 ### Implementing android widget
-#### solution
 references: https://www.youtube.com/watch?v=xGQJg31TPtU
 
+### Updating android widget
+references: https://code.tutsplus.com/tutorials/code-a-widget-for-your-android-app-updating-your-widget--cms-30528
