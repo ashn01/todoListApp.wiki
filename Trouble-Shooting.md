@@ -25,3 +25,8 @@ references: [https://code.tutsplus.com/tutorials/code-a-widget-for-your-android-
 #### solution
 used react-native-sqlite-storage, and followed its instruction
 references: [https://github.com/andpor/react-native-sqlite-storage](https://github.com/andpor/react-native-sqlite-storage)
+
+### Push notification fired after build
+push notification fires immediately with [react-native-push-notification](https://www.npmjs.com/package/react-native-push-notification)
+#### solution
+property of date shouldn't be past
